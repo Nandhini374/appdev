@@ -16,7 +16,7 @@ import com.examly.springapp.service.UserService;
 @RequestMapping("/auth")
 public class UserController {
 
-         @Autowired
+    @Autowired
     UserService userService;
 
     @PostMapping("/api/user")

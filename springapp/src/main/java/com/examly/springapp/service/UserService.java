@@ -20,10 +20,10 @@ public class UserService {
     }
 
     @Autowired
-    PasswordEncoder psw;
+    PasswordEncoder password;
 
     public User addUser(User user) {
-        user.setPassword((psw.encode(user.getPassword())));
+        user.setPassword((password.encode(user.getPassword())));
         return userRepository.save(user);
     }
 
