@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
-public class GlobalExpectionHandler {
+public class GlobalExceptionHandler {
        @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<?> handleerr(MethodArgumentNotValidException ex){
         Map<String,Object> err=new HashMap<>();

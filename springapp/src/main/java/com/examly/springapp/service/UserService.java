@@ -11,7 +11,6 @@ import com.examly.springapp.repository.UserRepository;
 
 @Service
 public class UserService {
-
     private final UserRepository userRepository;
 
     @Autowired
@@ -21,6 +20,7 @@ public class UserService {
 
     @Autowired
     PasswordEncoder password;
+  
 
     public User addUser(User user) {
         user.setPassword((password.encode(user.getPassword())));
