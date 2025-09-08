@@ -77,7 +77,7 @@ function PetListing() {
         <ul>
           {filteredPets.map((pet) => (
             <li key={pet.id}>
-              <Link to={/pets/${pet.id}}>{pet.name}</Link> - {pet.species}
+              <Link to={`/pets/${pet.id}`}>{pet.name}</Link> - {pet.species}
             </li>
           ))}
         </ul>
