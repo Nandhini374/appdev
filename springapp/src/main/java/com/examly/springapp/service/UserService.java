@@ -11,22 +11,17 @@ import com.examly.springapp.repository.UserRepository;
 
 @Service
 public class UserService {
-    private final UserRepository userRepository;
-
+    
     @Autowired
-    public UserService(UserRepository userRepository) {
-        this.userRepository = userRepository;
-    }
-
+    UserRepository userRepository;
+    
     @Autowired
     PasswordEncoder password;
-  
 
     public User addUser(User user) {
         user.setPassword((password.encode(user.getPassword())));
         return userRepository.save(user);
     }
-
     public List<User> getUsers() {
         return userRepository.findAll();
     }
