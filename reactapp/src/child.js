@@ -1,11 +1,9 @@
-import React, { Component } from 'react'
+import React from 'react'
 
-export class child extends Component {
-  render() {
-    return (
-      <div>child</div>
-    )
-  }
+export const child = (props) => {
+  return (
+    <div>
+        <parent name ="This is state & props"></parent>
+    </div>
+  )
 }
-
-export default child

@@ -2,6 +2,8 @@ import React from 'react'
 
 export const parent = () => {
   return (
-    <div>parent</div>
+    <div>
+        <h1>{props.name}</h1>
+    </div>
   )
 }
