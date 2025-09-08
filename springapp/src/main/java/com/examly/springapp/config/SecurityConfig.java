@@ -10,7 +10,7 @@ import org.springframework.security.web.SecurityFilterChain;
 @Configuration
 public class SecurityConfig {
 
-       @Bean
+    @Bean
     public SecurityFilterChain sfc(HttpSecurity httpSecurity) throws Exception{
         httpSecurity.csrf().disable().authorizeHttpRequests(auth->auth
         .requestMatchers("/auth/**")
@@ -19,10 +19,8 @@ public class SecurityConfig {
         .formLogin();
         return httpSecurity.build();
     }
-
-
     @Bean
-    public PasswordEncoder psw(){
+    public PasswordEncoder password(){
         return new BCryptPasswordEncoder();
     }
 
