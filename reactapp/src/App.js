@@ -1,14 +1,18 @@
-import React from 'react'
-import Demo from './component/Demo'
-import Parent from './component/Parent'
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import PetListing from "./components/PetListing";
+import PetDetails from "./components/PetDetails";
 
-const App = () => {
+function App() {
   return (
-    <div>
-      <Demo></Demo>
-      <Parent></Parent>
-    </div>
-  )
+    <Router>
+      <Routes>
+        <Route path="/" element={<PetListing />} />
+        <Route path="/pets/:id" element={<PetDetails />} />
+        <Route path="*" element={<div>Page Not Found</div>} />
+      </Routes>
+    </Router>
+  );
 }
 
-export default App
+export default App;
