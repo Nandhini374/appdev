@@ -25,4 +25,17 @@ public class UserService {
     public List<User> getUsers() {
         return userRepository.findAll();
     }
+    
+    // public Page<Pet> getPets(String name, String species, Pageable pageable) {
+    //     if (!name.isEmpty() && !species.isEmpty()) {
+    //         return petRepository.findByNameContainingIgnoreCaseAndSpeciesContainingIgnoreCase(name, species, pageable);
+    //     } else if (!name.isEmpty()) {
+    //         return petRepository.findByNameContainingIgnoreCase(name, pageable);
+    //     } else if (!species.isEmpty()) {
+    //         return petRepository.findBySpeciesContainingIgnoreCase(species, pageable);
+    //     } else {
+    //         return petRepository.findAll(pageable);
+    //     }
+    // }
+
 }
