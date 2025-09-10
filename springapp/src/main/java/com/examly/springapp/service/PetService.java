@@ -54,6 +54,7 @@ public class PetService {
    }*/
     
    public Page<Pet> getPets(String name, String species, Pageable pageable) {
+    
       if (!name.isEmpty() && !species.isEmpty()) {
           return petrepository.findByNameContainingIgnoreCaseAndSpeciesContainingIgnoreCase(name, species, pageable);
       } else if (!name.isEmpty()) {
